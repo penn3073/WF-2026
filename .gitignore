@@ -1,0 +1,15 @@
+# Build outputs
+build/
+out/
+*.exe
+*.obj
+*.o
+
+# IDE
+.vs/
+.vscode/
+*.user
+
+# OS
+Thumbs.db
+Desktop.ini
